@@ -8,6 +8,10 @@ Cybersecurity student @ ITS (Italy) — I spend my time breaking things to under
 
 > 🔭 Currently working on: **[GitPad](https://github.com/fedeaielli/gitpad)** —  local-first desktop editor for files that live in a Git repository you own.
 
+<p align="center">
+  <img src="koi/koi.gif" width="256" alt="My koi">
+</p>
+
 ### 🛡️ Security
 - Network security, penetration testing, threat modeling (NIS2/SCADA)
 - Hands-on with NoSQL injection, CSRF bypass, IDOR, race conditions, stored XSS
